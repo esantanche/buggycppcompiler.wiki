@@ -5,3 +5,4 @@ Welcome to the buggycppcompiler wiki!
 * one
 * two
 
+[Issue 1](https://github.com/esantanche/buggycppcompiler/issues/1)
